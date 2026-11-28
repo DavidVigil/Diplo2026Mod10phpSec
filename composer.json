@@ -1,0 +1,19 @@
+{
+    "name": "davidvv/modulo10",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Davidvv\\Modulo10\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "David Vigil",
+            "email": "angel.vvigil@hotmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
